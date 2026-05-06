@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Scaler Academy – Become the Professional Built for the Next Decade in AI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+<link rel="icon" href="https://www.scaler.com/favicon.svg"/>
+<link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+<header id="header" class="site-header">
+  <nav class="navbar">
+    <a href="#" class="brand-logo"><img src="https://www.scaler.com/storyblok-assets/f/290352327034910/190x40/762eb27df8/scaler-logo.svg" alt="Scaler" width="120" height="32"/></a>
+    <ul class="nav-list" id="navMenu">
+      <li class="nav-item has-dropdown"><a class="nav-link" href="#">Program <i class="fa-solid fa-chevron-down chev"></i></a>
+        <div class="dropdown">
+          <a href="#programs" class="dd-link"><i class="fa-solid fa-code dd-icon"></i><span><strong>Modern Software &amp; AI Engineering</strong><br>Full-stack + AI-integrated SWE</span></a>
+          <a href="#programs" class="dd-link"><i class="fa-solid fa-brain dd-icon"></i><span><strong>Data Science &amp; ML with AI</strong><br>From analytics to production ML</span></a>
+          <a href="#programs" class="dd-link"><i class="fa-solid fa-robot dd-icon"></i><span><strong>Advanced AIML &amp; Agentic AI</strong><br>LLMs, agents, and deployment</span></a>
+          <a href="#programs" class="dd-link"><i class="fa-solid fa-cloud dd-icon"></i><span><strong>DevOps, Cloud &amp; AI Platform</strong><br>Infra for modern AI teams</span></a>
+        </div>
+      </li>
+      <li class="nav-item"><a class="nav-link" href="#">Masterclass</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">AI Labs</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">Alumni</a></li>
+      <li class="nav-item has-dropdown"><a class="nav-link" href="#">Resources <i class="fa-solid fa-chevron-down chev"></i></a>
+        <div class="dropdown">
+          <a href="#" class="dd-link"><i class="fa-solid fa-book-open dd-icon"></i><span><strong>Blog</strong><br>AI careers and learning insights</span></a>
+          <a href="#podcast" class="dd-link"><i class="fa-solid fa-podcast dd-icon"></i><span><strong>Podcast</strong><br>Conversations with industry leaders</span></a>
+        </div>
+      </li>
+    </ul>
+    <div class="nav-actions">
+      <a href="#proof" class="btn btn-outline-sm">Placement Report</a>
+      <a href="#contact" class="btn btn-primary-sm">Request Callback</a>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </nav>
+  <div class="subnav">
+    <div class="container subnav-inner">
+      <a href="#" class="snav-link">Why Scaler</a>
+      <a href="#programs" class="snav-link">Program</a>
+      <a href="#success" class="snav-link">Stories</a>
+      <a href="#mentors" class="snav-link">People Behind Scaler</a>
+      <a href="#podcast" class="snav-link">Podcast</a>
+      <a href="#proof" class="snav-link">Placement Report</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="hero">
+  <div class="hero-bg"></div>
+  <div class="container hero-inner">
+    <div class="hero-text fade-up">
+      <div class="hero-eyebrow"><span class="eyebrow-pill">The market has already changed</span></div>
+      <h1 class="hero-headline">Become the Professional Built for the <span class="gradient-text">Next Decade in AI.</span></h1>
+      <p class="hero-sub">The investment that compounds. Strong technical foundations, AI integrated at every stage, and a curriculum that evolves as the market does.</p>
+      <div class="hero-ctas">
+        <a href="#contact" class="btn btn-primary btn-lg">Request A Callback</a>
+        <a href="#programs" class="btn btn-outline btn-lg">Book Free Live Class</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hs-item"><span class="hs-num">1,00,000+</span><span class="hs-label">Learners</span></div>
+        <div class="hs-sep"></div>
+        <div class="hs-item"><span class="hs-num">900+</span><span class="hs-label">Hiring Companies</span></div>
+        <div class="hs-sep"></div>
+        <div class="hs-item"><span class="hs-num">4x</span><span class="hs-label">Median CTC Hike</span></div>
+      </div>
+    </div>
+    <div class="hero-right fade-up">
+      <div class="hero-form-card">
+        <div class="hfc-head">
+          <h3>Talk to a counsellor</h3>
+          <p>Get personalised guidance on the right program for you</p>
+        </div>
+        <form class="hfc-form" onsubmit="return false">
+          <div class="hfc-field">
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter your full name"/>
+          </div>
+          <div class="hfc-field">
+            <label>Phone Number</label>
+            <div class="hfc-phone">
+              <div class="hfc-dial"><img src="https://flagcdn.com/w20/in.png" alt="IN" width="20"/><span>+91</span></div>
+              <input type="tel" placeholder="Enter your phone number"/>
+            </div>
+          </div>
+          <div class="hfc-field">
+            <label>Program of Interest</label>
+            <select>
+              <option value="">Select a program</option>
+              <option>Modern Software &amp; AI Engineering</option>
+              <option>Data Science &amp; ML with AI</option>
+              <option>Advanced AIML &amp; Agentic AI</option>
+              <option>DevOps, Cloud &amp; AI Platform</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-primary hfc-btn">Request A Callback <i class="fa-solid fa-arrow-right"></i></button>
+        </form>
+        <div class="hfc-social">
+          <div class="hfc-avatars">
+            <div class="hfc-av" style="background:#0055FF">A</div>
+            <div class="hfc-av" style="background:#BB1A69">R</div>
+            <div class="hfc-av" style="background:#06B6D4">S</div>
+            <div class="hfc-av" style="background:#011845">M</div>
+          </div>
+          <span>Join 1,00,000+ learners</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="ai-strip">
+    <div class="container ai-strip-inner">
+      <div class="ai-strip-text"><i class="fa-solid fa-bolt ai-bolt"></i><span>Check how AI-Ready is your profile</span></div>
+      <a href="#" class="btn btn-blue-sm">Unlock your score now <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+  </div>
+</section>
+
+<section class="built-diff" id="built-diff">
+  <div class="container">
+    <div class="section-header fade-up">
+      <span class="section-tag">Why Scaler</span>
+      <h2 class="section-title">Built Different, Designed to Last</h2>
+      <p class="section-sub">Four things no other program gives you</p>
+    </div>
+    <div class="bd-grid">
+      <div class="bd-feat scroll-reveal">
+        <div class="bd-icon"><i class="fa-solid fa-microchip"></i></div>
+        <h3>AI-Integrated Curriculum</h3>
+        <p>Every phase is structured around how the best technical teams work today, with AI embedded in how problems are framed, built, and shipped. Updated quarterly.</p>
+      </div>
+      <div class="bd-feat scroll-reveal">
+        <div class="bd-icon"><i class="fa-solid fa-robot"></i></div>
+        <h3>AI Powered Platform</h3>
+        <p>AI-assisted coding woven into every lab, assignment, and DSA problem with a 24x7 AI Companion that hints, critiques, and pair-programs alongside you.</p>
+      </div>
+      <div class="bd-feat scroll-reveal">
+        <div class="bd-icon"><i class="fa-solid fa-infinity"></i></div>
+        <h3>Lifelong Learning Access</h3>
+        <p>The curriculum moves as the market does. When the industry shifts, your knowledge shifts with it — at no extra cost. You're buying a living system. Built to last.</p>
+      </div>
+      <div class="bd-feat scroll-reveal">
+        <div class="bd-icon"><i class="fa-solid fa-layer-group"></i></div>
+        <h3>Strong Foundations</h3>
+        <p>DSA. System design. Engineering judgment. AI makes those fundamentals hit harder — not the other way around. Depth that doesn't expire.</p>
+      </div>
+    </div>
+  </div>
+  <div class="bd-bg-img"><img src="https://www.scaler.com/storyblok-assets/f/290352327034910/1440x660/99c497144a/why-scaler-bg.webp" alt="" loading="lazy"/></div>
+</section>
+
+<section class="programs-section" id="programs">
+  <div class="container">
+    <div class="section-header fade-up">
+      <span class="section-tag">Program</span>
+      <h2 class="section-title">Find the AI Path for your role</h2>
+    </div>
+    <div class="prog-tabs fade-up">
+      <button class="prog-tab active" data-prog="swe">AI Software Engineer</button>
+      <button class="prog-tab" data-prog="ds">AI Data Scientist &amp; ML</button>
+      <button class="prog-tab" data-prog="devops">DevOps, Cloud &amp; AI Platform</button>
+      <button class="prog-tab" data-prog="aiml">Advanced AI &amp; ML</button>
+    </div>
+    <div id="prog-swe" class="prog-card active scroll-reveal">
+      <div class="pc-left">
+        <div class="pc-tag">For Engineers Building Apps &amp; Systems</div>
+        <h3>Modern Software &amp; AI Engineering</h3>
+        <div class="pc-rating"><span class="pc-stars">&#9733; 4.8+</span><span class="pc-rcount">(25K+ Ratings)</span><span class="pc-dur"><i class="fa-regular fa-clock"></i> 12 Months</span></div>
+        <p class="pc-section-label">What you'll build</p>
+        <ul class="pc-features">
+          <li><span class="pc-num">01</span><div><strong>Strong engineering fundamentals</strong> — DSA, system design, and backend architecture built to the depth product company interviews demand.</div></li>
+          <li><span class="pc-num">02</span><div><strong>AI woven into every lab, assignment, and DSA problem</strong> — with a 24x7 AI Companion that hints, critiques your approach, and pair-programs alongside you.</div></li>
+          <li><span class="pc-num">03</span><div><strong>Specialisation in Generative AI</strong> — build, evaluate, and ship production AI systems as part of the programme.</div></li>
+        </ul>
+        <div class="pc-actions">
+          <a href="#" class="btn btn-primary">Go To Program <i class="fa-solid fa-arrow-right"></i></a>
+          <a href="#" class="btn btn-outline-sm">Download Brochure</a>
+        </div>
+      </div>
+      <div class="pc-right">
+        <div class="pc-highlight">
+          <div class="pc-h-badge">Top Hiring Companies</div>
+          <div class="pc-logos"><span>Google</span><span>Microsoft</span><span>Amazon</span><span>Meta</span><span>Adobe</span><span>Atlassian</span><span>Flipkart</span><span>Razorpay</span></div>
+          <div class="pc-h-divider"></div>
+          <div class="pc-h-badge">Average CTC</div>
+          <div class="pc-ctc">50 LPA</div><div class="pc-ctc-sub">Median: 38 LPA</div>
+        </div>
+      </div>
+    </div>
+    <div id="prog-ds" class="prog-card scroll-reveal">
+      <div class="pc-left">
+        <div class="pc-tag">For Engineers Building Apps &amp; Systems</div>
+        <h3>Modern Data Science and ML with Specialisation in AI</h3>
+        <div class="pc-rating"><span class="pc-stars">&#9733; 4.7+</span><span class="pc-rcount">(15K+ Ratings)</span><span class="pc-dur"><i class="fa-regular fa-clock"></i> 12 Months</span></div>
+        <p class="pc-section-label">What you'll build</p>
+        <ul class="pc-features">
+          <li><span class="pc-num">01</span><div><strong>Data science and ML fundamentals</strong> — SQL, Python, statistics, machine learning, and MLOps taught as a connected system from raw data to deployed model.</div></li>
+          <li><span class="pc-num">02</span><div><strong>AI-native workflows integrated into every lab</strong> — with a 24x7 AI Companion that trains you to generate, validate, and refine AI outputs at every stage.</div></li>
+          <li><span class="pc-num">03</span><div><strong>Specialisation in Generative AI and AI Engineering</strong> — build, evaluate, and deploy production AI systems as a core part of the programme.</div></li>
+        </ul>
+        <div class="pc-actions">
+          <a href="#" class="btn btn-primary">Go To Program <i class="fa-solid fa-arrow-right"></i></a>
+          <a href="#" class="btn btn-outline-sm">Download Brochure</a>
+        </div>
+      </div>
+      <div class="pc-right">
+        <div class="pc-highlight">
+          <div class="pc-h-badge">Top Hiring Companies</div>
+          <div class="pc-logos"><span>Amazon</span><span>PhonePe</span><span>Flipkart</span><span>Meesho</span><span>Paytm</span><span>Groww</span><span>CRED</span><span>Fractal</span></div>
+          <div class="pc-h-divider"></div>
+          <div class="pc-h-badge">Average CTC</div>
+          <div class="pc-ctc">42 LPA</div><div class="pc-ctc-sub">Median: 30 LPA</div>
+        </div>
+      </div>
+    </div>
+    <div id="prog-devops" class="prog-card scroll-reveal">
+      <div class="pc-left">
+        <div class="pc-tag">For Engineers Building a scaleable career</div>
+        <h3>DevOps, Cloud &amp; AI Platform Engineering</h3>
+        <div class="pc-rating"><span class="pc-stars">&#9733; 4.7+</span><span class="pc-rcount">(8K+ Ratings)</span><span class="pc-dur"><i class="fa-regular fa-clock"></i> 12 Months</span></div>
+        <p class="pc-section-label">What you'll build</p>
+        <ul class="pc-features">
+          <li><span class="pc-num">01</span><div><strong>DevOps and Cloud Engineering</strong> — Linux to Kubernetes, CI/CD, Terraform, and AWS taught as one system for real-world deployment.</div></li>
+          <li><span class="pc-num">02</span><div><strong>AI-native operations across workflows</strong> — Observability, anomaly detection, and agentic automation to run self-healing, intelligent systems.</div></li>
+          <li><span class="pc-num">03</span><div><strong>Specialisation in AI-powered infrastructure</strong> — Build and deploy AI systems using Kubeflow, KServe, LangChain, Bedrock, and modern cloud tooling.</div></li>
+        </ul>
+        <div class="pc-actions">
+          <a href="#" class="btn btn-primary">Go To Program <i class="fa-solid fa-arrow-right"></i></a>
+          <a href="#" class="btn btn-outline-sm">Download Brochure</a>
+        </div>
+      </div>
+      <div class="pc-right">
+        <div class="pc-highlight">
+          <div class="pc-h-badge">Top Hiring Companies</div>
+          <div class="pc-logos"><span>Amazon</span><span>Google</span><span>Netflix</span><span>Atlassian</span><span>Juspay</span><span>ShareChat</span><span>Navi</span><span>Zepto</span></div>
+          <div class="pc-h-divider"></div>
+          <div class="pc-h-badge">Average CTC</div>
+          <div class="pc-ctc">38 LPA</div><div class="pc-ctc-sub">Median: 28 LPA</div>
+        </div>
+      </div>
+    </div>
+    <div id="prog-aiml" class="prog-card scroll-reveal">
+      <div class="pc-left">
+        <div class="pc-tag">For Engineers Building Apps &amp; Systems</div>
+        <h3>Advanced AIML with Specialisation in Agentic AI</h3>
+        <div class="pc-rating"><span class="pc-stars">&#9733; 4.6+</span><span class="pc-rcount">(4K+ Ratings)</span><span class="pc-dur"><i class="fa-regular fa-clock"></i> 12 Months</span></div>
+        <p class="pc-section-label">What you'll build</p>
+        <ul class="pc-features">
+          <li><span class="pc-num">01</span><div><strong>ML fundamentals to full AI engineering</strong> — Theory, deep learning, NLP, computer vision, through to RAG pipelines, fine-tuning, and production deployment.</div></li>
+          <li><span class="pc-num">02</span><div><strong>Agentic system design as a core discipline</strong> — LangChain, LangGraph, CrewAI, and Autogen, with the judgement to know when to prompt, when to RAG, when to fine-tune.</div></li>
+          <li><span class="pc-num">03</span><div><strong>One connected programme</strong> — The complete AI lifecycle — owned end to end.</div></li>
+        </ul>
+        <div class="pc-actions">
+          <a href="#" class="btn btn-primary">Go To Program <i class="fa-solid fa-arrow-right"></i></a>
+          <a href="#" class="btn btn-outline-sm">Download Brochure</a>
+        </div>
+      </div>
+      <div class="pc-right">
+        <div class="pc-highlight">
+          <div class="pc-h-badge">Top Hiring Companies</div>
+          <div class="pc-logos"><span>Google</span><span>Microsoft</span><span>Amazon</span><span>Anthropic</span><span>Cohere</span><span>Zomato</span><span>Dream11</span><span>GoKwik</span></div>
+          <div class="pc-h-divider"></div>
+          <div class="pc-h-badge">Average CTC</div>
+          <div class="pc-ctc">65 LPA</div><div class="pc-ctc-sub">Median: 48 LPA</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="success-section" id="success">
+  <div class="container">
+    <div class="section-header fade-up">
+      <span class="section-tag">Stories</span>
+      <h2 class="section-title">Real AI-era career moves,<br>not generic success stories.</h2>
+      <p class="section-sub">Numbers tell part of the story. These are the role shifts behind them.</p>
+    </div>
+    <div class="reviews-grid">
+      <div class="rv-card scroll-reveal">
+        <div class="rv-top"><div class="rv-avatar">SP</div><div class="rv-info"><strong>Shivam Prakash</strong><span>Computer Scientist, Adobe</span></div></div>
+        <div class="rv-journey"><span class="rv-before">Backend Engineer, Ericsson</span><i class="fa-solid fa-arrow-right rv-arrow"></i><span class="rv-after">Computer Scientist, Adobe</span></div>
+        <p>"3 offers received. This journey has been an incredible blend of theoretical knowledge and hands-on experience, equipping me with the skills to tackle real-world challenges in AI and ML."</p>
+        <img src="https://www.scaler.com/storyblok-assets/f/290352327034910/25x44/364cba3558/stars-review.png" alt="stars" class="rv-stars-img"/>
+      </div>
+      <div class="rv-card scroll-reveal">
+        <div class="rv-top"><div class="rv-avatar">SB</div><div class="rv-info"><strong>Sahil Bansal</strong><span>Data Scientist, Fractal</span></div></div>
+        <div class="rv-journey"><span class="rv-before">Junior Developer</span><i class="fa-solid fa-arrow-right rv-arrow"></i><span class="rv-after">Data Scientist, Fractal</span></div>
+        <p>"In just 2.5 months of joining Scaler, I learned fundamentals and advanced-level concepts in Data Science and ML. The structured approach and comprehensive curriculum made this journey incredibly rewarding."</p>
+        <img src="https://www.scaler.com/storyblok-assets/f/290352327034910/25x44/364cba3558/stars-review.png" alt="stars" class="rv-stars-img"/>
+      </div>
+      <div class="rv-card scroll-reveal">
+        <div class="rv-top"><div class="rv-avatar">RS</div><div class="rv-info"><strong>Rajesh Somasundaram</strong><span>ML Ops Engineer-2, NinjaCart</span></div></div>
+        <div class="rv-journey"><span class="rv-before">Software Engineer-II, HERE Technologies</span><i class="fa-solid fa-arrow-right rv-arrow"></i><span class="rv-after">ML Ops Eng-2, NinjaCart</span></div>
+        <p>"Scaler's program helped me bridge the gap between software engineering and ML engineering. The 1:1 mentorship from industry professionals was genuinely transformative."</p>
+        <img src="https://www.scaler.com/storyblok-assets/f/290352327034910/25x44/364cba3558/stars-review.png" alt="stars" class="rv-stars-img"/>
+      </div>
+      <div class="rv-card scroll-reveal">
+        <div class="rv-top"><div class="rv-avatar">DT</div><div class="rv-info"><strong>Divyanshu Tanter</strong><span>AI Researcher, Dassault Systems</span></div></div>
+        <div class="rv-journey"><span class="rv-before">Data Scientist, Wipro Limited</span><i class="fa-solid fa-arrow-right rv-arrow"></i><span class="rv-after">AI Researcher, Dassault Systems</span></div>
+        <p>"4 offers received. The program's focus on agentic AI and LLMs prepared me for exactly where the industry is heading. Best career investment I've made."</p>
+        <img src="https://www.scaler.com/storyblok-assets/f/290352327034910/25x44/364cba3558/stars-review.png" alt="stars" class="rv-stars-img"/>
+      </div>
+      <div class="rv-card scroll-reveal">
+        <div class="rv-top"><div class="rv-avatar">MK</div><div class="rv-info"><strong>Madhuri Kukreja</strong><span>Associate Analyst, Razorpay</span></div></div>
+        <div class="rv-journey"><span class="rv-before">Associate Analyst, XL Dynamics</span><i class="fa-solid fa-arrow-right rv-arrow"></i><span class="rv-after">Associate Analyst, Razorpay</span></div>
+        <p>"Moving from a services company to a product company felt impossible before Scaler. The system design curriculum and mock interviews made all the difference."</p>
+        <img src="https://www.scaler.com/storyblok-assets/f/290352327034910/25x44/364cba3558/stars-review.png" alt="stars" class="rv-stars-img"/>
+      </div>
+      <div class="rv-card scroll-reveal">
+        <div class="rv-top"><div class="rv-avatar">VS</div><div class="rv-info"><strong>Vempali Sivasanthosh</strong><span>Full Stack Data Engineer, Fractal</span></div></div>
+        <div class="rv-journey"><span class="rv-before">Backend Developer</span><i class="fa-solid fa-arrow-right rv-arrow"></i><span class="rv-after">Full Stack Data Engineer, Fractal</span></div>
+        <p>"Scaler Academy's program is truly exceptional, providing me with the skills and confidence necessary to thrive. The practical projects and real-world scenarios prepared me well."</p>
+        <img src="https://www.scaler.com/storyblok-assets/f/290352327034910/25x44/364cba3558/stars-review.png" alt="stars" class="rv-stars-img"/>
+      </div>
+    </div>
+    <div class="success-video fade-up">
+      <div class="sv-thumb" id="svThumb">
+        <img src="https://www.scaler.com/storyblok-assets/f/290352327034910/1280x720/74665918a1/success-stories-video-thumbnail.webp" alt="Success Stories Video" loading="lazy"/>
+        <div class="sv-play"><i class="fa-solid fa-play"></i></div>
+      </div>
+      <div class="sv-iframe" id="svIframe" style="display:none">
+        <iframe src="" title="Scaler Success Stories" allowfullscreen loading="lazy" id="svIframeEl"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="instructors-section" id="mentors">
+  <div class="container">
+    <div class="section-header fade-up">
+      <span class="section-tag">People Behind Scaler</span>
+      <h2 class="section-title">The People Behind Scaler</h2>
+      <p class="section-sub">Instructors, mentors, and leaders from industry who shape what you learn and how you grow.</p>
+    </div>
+  </div>
+  <div class="inst-strips">
+    <div class="inst-strip inst-strip-1">
+      <img src="https://www.scaler.com/storyblok-assets/f/290352327034910/4758x486/48e3f78d60/instructor_1.webp" alt="Scaler Instructors" loading="lazy"/>
+      <img src="https://www.scaler.com/storyblok-assets/f/290352327034910/4758x486/48e3f78d60/instructor_1.webp" alt="Scaler Instructors" loading="lazy"/>
+    </div>
+    <div class="inst-strip inst-strip-2">
+      <img src="https://www.scaler.com/storyblok-assets/f/290352327034910/5052x486/a4833edad9/scaler-people-20.webp" alt="Scaler People" loading="lazy"/>
+      <img src="https://www.scaler.com/storyblok-assets/f/290352327034910/5052x486/a4833edad9/scaler-people-20.webp" alt="Scaler People" loading="lazy"/>
+    </div>
+    <div class="inst-strip inst-strip-3">
+      <img src="https://www.scaler.com/storyblok-assets/f/290352327034910/4464x486/fd55f9ddd4/scaler-people-carousel-1.webp" alt="Scaler People Carousel" loading="lazy"/>
+      <img src="https://www.scaler.com/storyblok-assets/f/290352327034910/4464x486/fd55f9ddd4/scaler-people-carousel-1.webp" alt="Scaler People Carousel" loading="lazy"/>
+    </div>
+  </div>
+</section>
+
+<section class="podcast-section" id="podcast">
+  <div class="container">
+    <div class="section-header fade-up">
+      <span class="section-tag">Podcast</span>
+      <h2 class="section-title">Conversations with the<br>people shaping AI</h2>
+      <p class="section-sub">Founders, engineers, and researchers share what they are actually building, hiring for, and betting on.</p>
+    </div>
+    <div class="pod-grid">
+      <div class="pod-card scroll-reveal">
+        <div class="pod-thumb" onclick="playPod(this,'vYFBFCMZ5_s')">
+          <img src="https://www.scaler.com/storyblok-assets/f/290352327034910/1280x720/c6f06b4283/logic-coding-vibe-coded.webp" alt="Podcast 1" loading="lazy"/>
+          <div class="pod-play"><i class="fa-solid fa-play"></i></div>
+          <div class="pod-iframe-wrap" style="display:none"></div>
+        </div>
+        <div class="pod-info"><p class="pod-title">Coding Isn't Enough to Build Great Products</p><p class="pod-guest">ft. <strong>Akhil Gupta</strong></p><p class="pod-role">Founder Insights, @NoBrokerOfficial</p></div>
+      </div>
+      <div class="pod-card scroll-reveal">
+        <div class="pod-thumb" onclick="playPod(this,'pxJYjW_6pjs')">
+          <img src="https://www.scaler.com/storyblok-assets/f/290352327034910/1280x720/a3d6c29d84/scaler-podcast-ripling.webp" alt="Podcast 2" loading="lazy"/>
+          <div class="pod-play"><i class="fa-solid fa-play"></i></div>
+          <div class="pod-iframe-wrap" style="display:none"></div>
+        </div>
+        <div class="pod-info"><p class="pod-title">The Engineer of 2026 Will Look Very Different</p><p class="pod-guest">ft. <strong>Albert Strasheim</strong></p><p class="pod-role">CTO @ Rippling</p></div>
+      </div>
+      <div class="pod-card scroll-reveal">
+        <div class="pod-thumb" onclick="playPod(this,'SskjXcsbQLg')">
+          <img src="https://www.scaler.com/storyblok-assets/f/290352327034910/1280x720/f418a6cfc4/scaler-podcast-sherlocks.webp" alt="Podcast 3" loading="lazy"/>
+          <div class="pod-play"><i class="fa-solid fa-play"></i></div>
+          <div class="pod-iframe-wrap" style="display:none"></div>
+        </div>
+        <div class="pod-info"><p class="pod-title">Building AI Products That Actually Work</p><p class="pod-guest">ft. <strong>Gaurav Toshniwal</strong></p><p class="pod-role">Founder @Sherlocks.ai</p></div>
+      </div>
+      <div class="pod-card scroll-reveal">
+        <div class="pod-thumb" onclick="playPod(this,'F0cHJaMVzYw')">
+          <img src="https://www.scaler.com/storyblok-assets/f/290352327034910/1280x720/cde570d756/scaler-podcast-primal-cto.jpg" alt="Podcast 4" loading="lazy"/>
+          <div class="pod-play"><i class="fa-solid fa-play"></i></div>
+          <div class="pod-iframe-wrap" style="display:none"></div>
+        </div>
+        <div class="pod-info"><p class="pod-title">How Tech Drives Business Outcomes</p><p class="pod-guest">ft. <strong>Saurabh Mittal</strong></p><p class="pod-role">CTO @PiramalFinance</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="usp-section" id="usp">
+  <div class="container">
+    <div class="section-header fade-up">
+      <span class="section-tag">How Scaler Works</span>
+      <h2 class="section-title">This isn't an AI content library.<br>It's a system built around AI-era progress.</h2>
+    </div>
+    <div class="usp-grid">
+      <div class="usp-row fade-up">
+        <div class="usp-left"><div class="usp-num">01</div><div class="usp-content"><span class="usp-tag">AI-first structured curriculum</span><h3>AI-first structured curriculum. Not retrofitted. Rebuilt.</h3><p>Every module reflects how the best engineering and data teams work today — with AI-assisted workflows, current interview standards, and the roles companies are hiring for now.</p></div></div>
+        <div class="usp-img"><img src="https://www.scaler.com/storyblok-assets/f/290352327034910/1800x2100/c179f519fb/usp-curricullum-1.webp" alt="Curriculum" loading="lazy"/></div>
+      </div>
+      <div class="usp-row fade-up">
+        <div class="usp-left"><div class="usp-num">02</div><div class="usp-content"><span class="usp-tag">1:1 mentor support</span><h3>The people who guide you are also building the industry</h3><p>Your mentors are active industry professionals — currently employed, currently hiring, currently solving the same problems you will face.</p></div></div>
+        <div class="usp-img"><img src="https://www.scaler.com/storyblok-assets/f/290352327034910/1800x1683/f6acf751e2/usp_mentor.webp" alt="Mentors" loading="lazy"/></div>
+      </div>
+      <div class="usp-row fade-up">
+        <div class="usp-left"><div class="usp-num">03</div><div class="usp-content"><span class="usp-tag">Projects, AI labs, and evaluated practice</span><h3>You learn it. You use it. You get evaluated on it.</h3><p>Projects land module by module, tied to real business cases and interview-ready builds. The distance between learning and application is zero.</p></div></div>
+        <div class="usp-img"><img src="https://www.scaler.com/storyblok-assets/f/290352327034910/1800x2100/f5af4b5f8a/usp-projects-1.webp" alt="Projects" loading="lazy"/></div>
+      </div>
+      <div class="usp-row fade-up">
+        <div class="usp-left"><div class="usp-num">04</div><div class="usp-content"><span class="usp-tag">Scaler-built preparation products</span><h3>The practice environment is built to match the hiring environment.</h3><p>Scaler's own coding platform, terminal-based judges, and AI mock interviews are built in-house.</p></div></div>
+        <div class="usp-img"><img src="https://www.scaler.com/storyblok-assets/f/290352327034910/1800x2100/87385fcbb7/platform.webp" alt="Platform" loading="lazy"/></div>
+      </div>
+      <div class="usp-row fade-up">
+        <div class="usp-left"><div class="usp-num">05</div><div class="usp-content"><span class="usp-tag">Backed by a Strong Tech Community</span><h3>Community, accountability, and career support.</h3><p>Structured check-ins, career support, and exclusive access to 1,00,000+ Scaler alumni keep you moving long after the program ends.</p></div></div>
+        <div class="usp-img"><img src="https://www.scaler.com/storyblok-assets/f/290352327034910/1800x2100/59ac81abf7/support.webp" alt="Community" loading="lazy"/></div>
+      </div>
+      <div class="usp-row fade-up">
+        <div class="usp-left"><div class="usp-num">06</div><div class="usp-content"><span class="usp-tag">Learning never ends</span><h3>The program ends. The access does not.</h3><p>Live sessions, regular curriculum updates, and lifetime access to recorded content mean you remain current as the industry moves.</p></div></div>
+        <div class="usp-img"><img src="https://www.scaler.com/storyblok-assets/f/290352327034910/1800x2100/cde44442da/lifetime.webp" alt="Lifelong Learning" loading="lazy"/></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="proof-section" id="proof">
+  <div class="container">
+    <div class="section-header fade-up">
+      <span class="section-tag">Shaping careers since 2019</span>
+      <h2 class="section-title">In the AI era, proof matters,<br>more than empty promises</h2>
+      <p class="section-sub">Based on the 2024 Scaler career transition assessment</p>
+    </div>
+    <div class="proof-grid">
+      <div class="proof-card scroll-reveal"><div class="pf-num"><span class="countup" data-target="93">0</span>%</div><div class="pf-label">Career transition rate for the assessed 2024 Academy cohort</div></div>
+      <div class="proof-card scroll-reveal"><div class="pf-num">&#8377;<span class="countup" data-target="22">0</span> LPA</div><div class="pf-label">Overall median CTC post-Scaler, up from &#8377;9 LPA pre-Scaler</div></div>
+      <div class="proof-card scroll-reveal"><div class="pf-num"><span class="countup" data-target="126">0</span>%</div><div class="pf-label">Median hike in CTC for learners who completed the program</div></div>
+      <div class="proof-card scroll-reveal"><div class="pf-num">&#8377;<span class="countup" data-target="45">0</span> LPA</div><div class="pf-label">Median CTC for the top 25% of the assessed cohort</div></div>
+    </div>
+    <div class="proof-img-wrap fade-up"><img src="https://www.scaler.com/storyblok-assets/f/290352327034910/1160x474/6cbf22ee86/placement-proof-default.jpg" alt="Placement Proof" loading="lazy"/></div>
+    <div class="proof-cta fade-up"><a href="#" class="btn btn-primary btn-lg">Placement Report <i class="fa-solid fa-download"></i></a></div>
+  </div>
+</section>
+
+<section class="blog-section" id="blog">
+  <div class="container">
+    <div class="section-header fade-up">
+      <span class="section-tag">Blog</span>
+      <h2 class="section-title">From the Scaler editorial desk</h2>
+      <p class="section-sub">Deep dives on AI careers, learning strategies, and what the data actually says about the market.</p>
+    </div>
+    <div class="blog-grid fade-up">
+      <div class="blog-card blog-featured">
+        <div class="blog-img"><img src="https://www.scaler.com/storyblok-assets/f/290352327034910/1128x633/32d63ff78e/blog_3.webp" alt="Blog" loading="lazy"/></div>
+        <div class="blog-body"><span class="blog-tag">AI Engineering</span><h3>AI Agent Frameworks: What It Is &amp; How It Works</h3><p>This article covers AI agent frameworks, their frameworks, core fundamentals and implementation.</p><div class="blog-meta"><span>Agnish Rawat</span><span>20 min read</span></div></div>
+      </div>
+      <div class="blog-card"><div class="blog-body"><span class="blog-tag">Career</span><h3>Will AI Replace Software Engineers? Truth, Opinions and Career Impact</h3><p>Read how AI is changing software development, and where it will replace or automate developer tasks.</p><div class="blog-meta"><span>Team Scaler</span><span>14 min read</span></div></div></div>
+      <div class="blog-card"><div class="blog-body"><span class="blog-tag">SQL</span><h3>SQL Roadmap 2026: Learning Path, Career Roles and Tools to Master</h3><p>Learn why SQL still matters, paths possible, fundamentals needed and 2026 salary outlook.</p><div class="blog-meta"><span>Tushar Bisht</span><span>14 min read</span></div></div></div>
+      <div class="blog-card"><div class="blog-body"><span class="blog-tag">Projects</span><h3>Top Generative AI Projects to Build in 2026 to Get You Hired</h3><p>Best portfolio-based recommended projects, skills you use, tools and frameworks you need to know.</p><div class="blog-meta"><span>Team Scaler</span><span>19 min read</span></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="news-section" id="news">
+  <div class="container">
+    <div class="section-header fade-up">
+      <span class="section-tag">News</span>
+      <h2 class="section-title">Featured in the News</h2>
+    </div>
+    <div class="news-grid fade-up">
+      <div class="news-card"><div class="news-img"><img src="https://www.scaler.com/storyblok-assets/f/290352327034910/1677x950/071cfed1ec/google_start-up_-news.webp" alt="Google News" loading="lazy"/></div><div class="news-body"><p class="news-date">10th April, 2026</p><h4>Google for Startups and Scaler launch AI skilling program for Indian founders</h4></div></div>
+      <div class="news-card"><div class="news-img"><img src="https://www.scaler.com/storyblok-assets/f/290352327034910/1677x950/2d35385017/apple_news.webp" alt="Apple News" loading="lazy"/></div><div class="news-body"><p class="news-date">2nd May, 2025</p><h4>Scaler School of Technology Student Becomes Only Indian to Join Apple Developer Academy, Bali</h4></div></div>
+      <div class="news-card"><div class="news-img"><img src="https://www.scaler.com/storyblok-assets/f/290352327034910/1677x950/b1e08840fb/gahan-ai_news.webp" alt="Gahan AI" loading="lazy"/></div><div class="news-body"><p class="news-date">26th May, 2025</p><h4>Scaler Innovation and Gahan AI collaborate on autonomous navigation systems for mining industry</h4></div></div>
+      <div class="news-card"><div class="news-img"><img src="https://www.scaler.com/storyblok-assets/f/290352327034910/1677x950/ed55af579b/pgp_news.webp" alt="PGP News" loading="lazy"/></div><div class="news-body"><p class="news-date">3rd December, 2025</p><h4>Edtech company Scaler launches 12-month Online PGP in Business and AI for working professionals</h4></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="ticker-section">
+  <div class="container ticker-header fade-up"><h3>AI-first curriculum built by 100+ engineers from</h3></div>
+  <div class="ticker-wrap"><div class="ticker-track">
+    <img src="https://www.scaler.com/storyblok-assets/f/290352327034910/550x19/42d2282158/ticker-logo.webp" alt="Companies" loading="lazy"/>
+    <img src="https://www.scaler.com/storyblok-assets/f/290352327034910/550x19/42d2282158/ticker-logo.webp" alt="Companies" loading="lazy"/>
+    <img src="https://www.scaler.com/storyblok-assets/f/290352327034910/550x19/42d2282158/ticker-logo.webp" alt="Companies" loading="lazy"/>
+  </div></div>
+</section>
+
+<section class="enterprise-section" id="enterprise">
+  <div class="container">
+    <div class="ent-inner fade-up">
+      <div class="ent-text">
+        <span class="section-tag light">Enterprise</span>
+        <h2>Enterprise AI delivery</h2>
+        <p>We run custom AI training and capability programs for some of the world's largest engineering and product teams — with measurable outcomes and industry relevance.</p>
+        <div class="ent-logos-wrap"><img src="https://www.scaler.com/storyblok-assets/f/290352327034910/1021x72/79db75d5ac/enterprise_logos.webp" alt="Enterprise Clients" loading="lazy"/></div>
+        <a href="#" class="btn btn-white">Talk to Sales <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      <div class="ent-stats">
+        <div class="ent-stat-card"><div class="esc-num">5,000+</div><div class="esc-label">Engineers Trained</div></div>
+        <div class="ent-stat-card"><div class="esc-num">50+</div><div class="esc-label">Enterprise Clients</div></div>
+        <div class="ent-stat-card"><div class="esc-num">94%</div><div class="esc-label">Satisfaction Score</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="collab-section">
+  <div class="container collab-inner fade-up">
+    <p class="collab-label">Institutional partnerships</p>
+    <img src="https://www.scaler.com/storyblok-assets/f/290352327034910/531x66/3f40d5ecb3/collab_logos.webp" alt="Collaboration Logos" loading="lazy"/>
+  </div>
+</section>
+
+<section class="cta-final" id="contact">
+  <div class="container">
+    <div class="cta-inner fade-up">
+      <img src="https://www.scaler.com/storyblok-assets/f/290352327034910/1440x186/0f7597541e/create-impact-tagline.svg" alt="Create Impact" class="cta-tagline" loading="lazy"/>
+      <p>Join 1,00,000+ professionals who chose to become irreplaceable in the age of AI.</p>
+      <div class="cta-btns">
+        <a href="#" class="btn btn-white btn-lg">Request A Callback</a>
+        <a href="#" class="btn btn-outline-white btn-lg">Book Free Live Class</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="container ft-top">
+    <div class="ft-brand">
+      <a href="#"><img src="https://www.scaler.com/storyblok-assets/f/290352327034910/190x40/762eb27df8/scaler-logo.svg" alt="Scaler" width="120" height="32" style="filter:brightness(0) invert(1)"/></a>
+      <p>Helping 1,00,000+ engineers become the professionals companies compete to hire.</p>
+      <div class="ft-social">
+        <a href="#" aria-label="Twitter"><img src="https://www.scaler.com/storyblok-assets/f/290352327034910/20x20/bf7dc137f8/twitter_icon.svg" alt="Twitter" width="16"/></a>
+        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="Quora"><img src="https://www.scaler.com/storyblok-assets/f/290352327034910/20x20/4829b37f15/quora_icon.svg" alt="Quora" width="16"/></a>
+      </div>
+      <div class="ft-app">
+        <img src="https://www.scaler.com/storyblok-assets/f/290352327034910/72x72/1d08a29d6e/scaler-app-qr-code.svg" alt="QR Code" width="64" class="ft-qr"/>
+        <img src="https://www.scaler.com/storyblok-assets/f/290352327034910/132x40/4662f88eec/google-play.svg" alt="Google Play" class="ft-gplay" loading="lazy"/>
+      </div>
+      <img src="https://www.scaler.com/storyblok-assets/f/290352327034910/80x80/d9ae1ac25e/iso-27001-scaler-badge.svg" alt="ISO 27001" width="60" class="ft-iso" loading="lazy"/>
+    </div>
+    <div class="ft-col"><h4>Programs</h4><a href="#">Software &amp; AI Engineering</a><a href="#">Data Science &amp; ML</a><a href="#">Advanced AIML</a><a href="#">DevOps &amp; Cloud</a><a href="#">Masterclass</a><a href="#">AI Labs</a></div>
+    <div class="ft-col"><h4>Company</h4><a href="#">About Us</a><a href="#">Careers</a><a href="#">Blog</a><a href="#">Press</a><a href="#">Alumni</a><a href="#">Contact</a></div>
+    <div class="ft-col"><h4>Resources</h4><a href="#">Placement Report</a><a href="#">Interview Prep</a><a href="#">DSA Practice</a><a href="#">System Design</a><a href="#">AI Tools</a><a href="#">InterviewBit</a></div>
+  </div>
+  <div class="ft-bottom">
+    <p>&copy; 2026 Scaler Academy. All rights reserved.</p>
+    <div class="ft-legal"><a href="#">Privacy Policy</a><a href="#">Terms of Service</a><a href="#">Refund Policy</a></div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
